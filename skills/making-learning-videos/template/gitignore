@@ -1,0 +1,11 @@
+.venv/
+media/
+__pycache__/
+*.pyc
+out/
+.DS_Store
+review/
+.env
+.env.*
+media_narrated_*/
+research/sources/

@@ -1,0 +1,12 @@
+[project]
+name = "learning-videos"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["manim>=0.22", "pytest", "numpy", "soundfile"]
+
+[project.optional-dependencies]
+narrate = ["openai", "python-dotenv"]   # render.py --narrate openai
+kokoro = ["kokoro"]                      # render.py --narrate kokoro (local, pulls in torch)
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
